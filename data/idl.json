@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "license": "CC BY 4.0",
- "date": "2026-11-23T18:28:25.107Z",
+ "date": "2026-11-30T19:30:59.943Z",
  "node": "v22.23.3",
  "webref": {
   "package": "@webref/idl",
-  "version": "3.87.1"
+  "version": "3.88.0"
  },
  "browserSpecs": {
   "package": "browser-specs",
@@ -2997,6 +2997,64 @@
      "status": "P-P-",
      "members": [
       ["style", "a", "1010"]
+     ]
+    }
+   }
+  },
+  "css-overscroll": {
+   "title": "CSS Overscroll Behavior Module Level 1",
+   "url": "https://drafts.csswg.org/css-overscroll-1/",
+   "org": "W3C",
+   "interfaces": {
+    "Document": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "HTMLElement": {
+     "members": [
+      ["overscrollContainer", "a", "0000"],
+      ["overscrollArea", "a", "0000"],
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "MathMLElement": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "OverscrollEvent": {
+     "kind": "interface",
+     "inherits": "Event",
+     "status": "----",
+     "members": [
+      ["overscrollTarget", "a", "0000"],
+      ["overscrolling", "a", "0000"]
+     ]
+    },
+    "SVGElement": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "Window": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
      ]
     }
    }
@@ -7527,6 +7585,7 @@
       ["writingSuggestions", "a", "0000"],
       ["autocapitalize", "a", "0000"],
       ["autocorrect", "a", "0000"],
+      ["htmlCustomElementRegistry", "a", "0000"],
       ["innerText", "a", "1101"],
       ["outerText", "a", "1100"],
       ["attachInternals", "o", "1010"],
@@ -17114,6 +17173,7 @@
      "status": "----",
      "members": [
       ["registerTool", "o", "0000"],
+      ["waitForToolsUntil", "o", "0000"],
       ["getTools", "o", "0000"],
       ["executeTool", "o", "0000"],
       ["ontoolchange", "a", "0000"],

@@ -2,6 +2,50 @@
   "description": "What changed in the data, newest first: one entry per update (date, engine versions, featured status changes, Web IDL changes per engine, specs and interfaces added from @webref/idl). Appended by scripts/update.mjs; the site's What changed page is generated from it.",
   "entries": [
     {
+      "date": "2026-11-30",
+      "engines": [
+        {
+          "engine": "warpdom",
+          "version": "0.1.14"
+        },
+        {
+          "engine": "happy-dom",
+          "version": "21.0.4"
+        },
+        {
+          "engine": "jsdom",
+          "version": "31.0.1"
+        },
+        {
+          "engine": "linkedom",
+          "version": "0.18.15"
+        }
+      ],
+      "packages": [
+        {
+          "package": "@webref/idl",
+          "from": "3.87.1",
+          "to": "3.88.0"
+        }
+      ],
+      "featured": [],
+      "apisAdded": [],
+      "apisRemoved": [],
+      "idl": [],
+      "specsAdded": [
+        {
+          "id": "css-overscroll",
+          "title": "CSS Overscroll Behavior Module Level 1",
+          "group": null
+        }
+      ],
+      "specsRemoved": [],
+      "interfacesAdded": 1,
+      "interfacesRemoved": 0,
+      "membersAdded": 26,
+      "membersRemoved": 0
+    },
+    {
       "date": "2026-11-23",
       "engines": [
         {
