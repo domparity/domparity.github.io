@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "license": "CC BY 4.0",
- "date": "2026-11-23T18:28:25.107Z",
+ "date": "2026-12-11T22:23:43.225Z",
  "node": "v22.23.3",
  "webref": {
   "package": "@webref/idl",
-  "version": "3.87.1"
+  "version": "3.88.1"
  },
  "browserSpecs": {
   "package": "browser-specs",
@@ -13,9 +13,9 @@
  },
  "engines": [
   {
-   "key": "warpdom@0.1.14",
+   "key": "warpdom@0.2.0",
    "engine": "warpdom",
-   "version": "0.1.14"
+   "version": "0.2.0"
   },
   {
    "key": "happy-dom@21.0.4",
@@ -23,9 +23,9 @@
    "version": "21.0.4"
   },
   {
-   "key": "jsdom@31.0.1",
+   "key": "jsdom@31.2.0",
    "engine": "jsdom",
-   "version": "31.0.1"
+   "version": "31.2.0"
   },
   {
    "key": "linkedom@0.18.15",
@@ -3001,6 +3001,64 @@
     }
    }
   },
+  "css-overscroll": {
+   "title": "CSS Overscroll Behavior Module Level 1",
+   "url": "https://drafts.csswg.org/css-overscroll-1/",
+   "org": "W3C",
+   "interfaces": {
+    "Document": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "HTMLElement": {
+     "members": [
+      ["overscrollContainer", "a", "0000"],
+      ["overscrollArea", "a", "0000"],
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "MathMLElement": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "OverscrollEvent": {
+     "kind": "interface",
+     "inherits": "Event",
+     "status": "----",
+     "members": [
+      ["overscrollTarget", "a", "0000"],
+      ["overscrolling", "a", "0000"]
+     ]
+    },
+    "SVGElement": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    },
+    "Window": {
+     "members": [
+      ["onoverscrollstart", "a", "0000"],
+      ["onoverscrollchanging", "a", "0000"],
+      ["onoverscrollend", "a", "0000"],
+      ["onoverscrollcancel", "a", "0000"]
+     ]
+    }
+   }
+  },
   "css-paint-api": {
    "title": "CSS Painting API Level 1",
    "url": "https://drafts.css-houdini.org/css-paint-api-1/",
@@ -4196,22 +4254,22 @@
     "MediaQueryList": {
      "kind": "interface",
      "inherits": "EventTarget",
-     "status": "----",
+     "status": "--P-",
      "members": [
-      ["media", "a", "0000"],
-      ["matches", "a", "0000"],
-      ["addListener", "o", "0000"],
-      ["removeListener", "o", "0000"],
-      ["onchange", "a", "0000"]
+      ["media", "a", "0010"],
+      ["matches", "a", "0010"],
+      ["addListener", "o", "0010"],
+      ["removeListener", "o", "0010"],
+      ["onchange", "a", "0010"]
      ]
     },
     "MediaQueryListEvent": {
      "kind": "interface",
      "inherits": "Event",
-     "status": "-P--",
+     "status": "-PP-",
      "members": [
-      ["media", "a", "0000"],
-      ["matches", "a", "0000"]
+      ["media", "a", "0010"],
+      ["matches", "a", "0010"]
      ]
     },
     "MouseEvent": {
@@ -4269,7 +4327,7 @@
     },
     "Window": {
      "members": [
-      ["matchMedia", "o", "0100"],
+      ["matchMedia", "o", "0110"],
       ["screen", "a", "1110"],
       ["visualViewport", "a", "0000"],
       ["moveTo", "o", "1010"],
@@ -6418,135 +6476,135 @@
     "DOMMatrix": {
      "kind": "interface",
      "inherits": "DOMMatrixReadOnly",
-     "status": "-P--",
+     "status": "-PP-",
      "members": [
-      ["fromMatrix", "so", "0100"],
-      ["fromFloat32Array", "so", "0100"],
-      ["fromFloat64Array", "so", "0100"],
-      ["a", "a", "0100"],
-      ["b", "a", "0100"],
-      ["c", "a", "0100"],
-      ["d", "a", "0100"],
-      ["e", "a", "0100"],
-      ["f", "a", "0100"],
-      ["m11", "a", "0100"],
-      ["m12", "a", "0100"],
-      ["m13", "a", "0100"],
-      ["m14", "a", "0100"],
-      ["m21", "a", "0100"],
-      ["m22", "a", "0100"],
-      ["m23", "a", "0100"],
-      ["m24", "a", "0100"],
-      ["m31", "a", "0100"],
-      ["m32", "a", "0100"],
-      ["m33", "a", "0100"],
-      ["m34", "a", "0100"],
-      ["m41", "a", "0100"],
-      ["m42", "a", "0100"],
-      ["m43", "a", "0100"],
-      ["m44", "a", "0100"],
-      ["multiplySelf", "o", "0100"],
-      ["preMultiplySelf", "o", "0100"],
-      ["translateSelf", "o", "0100"],
-      ["scaleSelf", "o", "0100"],
-      ["scale3dSelf", "o", "0100"],
-      ["rotateSelf", "o", "0100"],
-      ["rotateFromVectorSelf", "o", "0100"],
-      ["rotateAxisAngleSelf", "o", "0100"],
-      ["skewXSelf", "o", "0100"],
-      ["skewYSelf", "o", "0100"],
-      ["invertSelf", "o", "0100"],
-      ["setMatrixValue", "o", "0100"]
+      ["fromMatrix", "so", "0110"],
+      ["fromFloat32Array", "so", "0110"],
+      ["fromFloat64Array", "so", "0110"],
+      ["a", "a", "0110"],
+      ["b", "a", "0110"],
+      ["c", "a", "0110"],
+      ["d", "a", "0110"],
+      ["e", "a", "0110"],
+      ["f", "a", "0110"],
+      ["m11", "a", "0110"],
+      ["m12", "a", "0110"],
+      ["m13", "a", "0110"],
+      ["m14", "a", "0110"],
+      ["m21", "a", "0110"],
+      ["m22", "a", "0110"],
+      ["m23", "a", "0110"],
+      ["m24", "a", "0110"],
+      ["m31", "a", "0110"],
+      ["m32", "a", "0110"],
+      ["m33", "a", "0110"],
+      ["m34", "a", "0110"],
+      ["m41", "a", "0110"],
+      ["m42", "a", "0110"],
+      ["m43", "a", "0110"],
+      ["m44", "a", "0110"],
+      ["multiplySelf", "o", "0110"],
+      ["preMultiplySelf", "o", "0110"],
+      ["translateSelf", "o", "0110"],
+      ["scaleSelf", "o", "0110"],
+      ["scale3dSelf", "o", "0110"],
+      ["rotateSelf", "o", "0110"],
+      ["rotateFromVectorSelf", "o", "0110"],
+      ["rotateAxisAngleSelf", "o", "0110"],
+      ["skewXSelf", "o", "0110"],
+      ["skewYSelf", "o", "0110"],
+      ["invertSelf", "o", "0110"],
+      ["setMatrixValue", "o", "0110"]
      ]
     },
     "DOMMatrixReadOnly": {
      "kind": "interface",
-     "status": "-P--",
+     "status": "-PP-",
      "members": [
-      ["fromMatrix", "so", "0100"],
-      ["fromFloat32Array", "so", "0100"],
-      ["fromFloat64Array", "so", "0100"],
-      ["a", "a", "0100"],
-      ["b", "a", "0100"],
-      ["c", "a", "0100"],
-      ["d", "a", "0100"],
-      ["e", "a", "0100"],
-      ["f", "a", "0100"],
-      ["m11", "a", "0100"],
-      ["m12", "a", "0100"],
-      ["m13", "a", "0100"],
-      ["m14", "a", "0100"],
-      ["m21", "a", "0100"],
-      ["m22", "a", "0100"],
-      ["m23", "a", "0100"],
-      ["m24", "a", "0100"],
-      ["m31", "a", "0100"],
-      ["m32", "a", "0100"],
-      ["m33", "a", "0100"],
-      ["m34", "a", "0100"],
-      ["m41", "a", "0100"],
-      ["m42", "a", "0100"],
-      ["m43", "a", "0100"],
-      ["m44", "a", "0100"],
-      ["is2D", "a", "0100"],
-      ["isIdentity", "a", "0100"],
-      ["translate", "o", "0100"],
-      ["scale", "o", "0100"],
-      ["scaleNonUniform", "o", "0100"],
-      ["scale3d", "o", "0100"],
-      ["rotate", "o", "0100"],
-      ["rotateFromVector", "o", "0100"],
-      ["rotateAxisAngle", "o", "0100"],
-      ["skewX", "o", "0100"],
-      ["skewY", "o", "0100"],
-      ["multiply", "o", "0100"],
-      ["flipX", "o", "0100"],
-      ["flipY", "o", "0100"],
-      ["inverse", "o", "0100"],
-      ["transformPoint", "o", "0100"],
-      ["toFloat32Array", "o", "0100"],
-      ["toFloat64Array", "o", "0100"],
-      ["toString", "o", "0100"],
-      ["toJSON", "o", "0100"]
+      ["fromMatrix", "so", "0110"],
+      ["fromFloat32Array", "so", "0110"],
+      ["fromFloat64Array", "so", "0110"],
+      ["a", "a", "0110"],
+      ["b", "a", "0110"],
+      ["c", "a", "0110"],
+      ["d", "a", "0110"],
+      ["e", "a", "0110"],
+      ["f", "a", "0110"],
+      ["m11", "a", "0110"],
+      ["m12", "a", "0110"],
+      ["m13", "a", "0110"],
+      ["m14", "a", "0110"],
+      ["m21", "a", "0110"],
+      ["m22", "a", "0110"],
+      ["m23", "a", "0110"],
+      ["m24", "a", "0110"],
+      ["m31", "a", "0110"],
+      ["m32", "a", "0110"],
+      ["m33", "a", "0110"],
+      ["m34", "a", "0110"],
+      ["m41", "a", "0110"],
+      ["m42", "a", "0110"],
+      ["m43", "a", "0110"],
+      ["m44", "a", "0110"],
+      ["is2D", "a", "0110"],
+      ["isIdentity", "a", "0110"],
+      ["translate", "o", "0110"],
+      ["scale", "o", "0110"],
+      ["scaleNonUniform", "o", "0110"],
+      ["scale3d", "o", "0110"],
+      ["rotate", "o", "0110"],
+      ["rotateFromVector", "o", "0110"],
+      ["rotateAxisAngle", "o", "0110"],
+      ["skewX", "o", "0110"],
+      ["skewY", "o", "0110"],
+      ["multiply", "o", "0110"],
+      ["flipX", "o", "0110"],
+      ["flipY", "o", "0110"],
+      ["inverse", "o", "0110"],
+      ["transformPoint", "o", "0110"],
+      ["toFloat32Array", "o", "0110"],
+      ["toFloat64Array", "o", "0110"],
+      ["toString", "o", "0110"],
+      ["toJSON", "o", "0110"]
      ]
     },
     "DOMPoint": {
      "kind": "interface",
      "inherits": "DOMPointReadOnly",
-     "status": "-P--",
+     "status": "-PP-",
      "members": [
-      ["fromPoint", "so", "0100"],
-      ["x", "a", "0100"],
-      ["y", "a", "0100"],
-      ["z", "a", "0100"],
-      ["w", "a", "0100"]
+      ["fromPoint", "so", "0110"],
+      ["x", "a", "0110"],
+      ["y", "a", "0110"],
+      ["z", "a", "0110"],
+      ["w", "a", "0110"]
      ]
     },
     "DOMPointReadOnly": {
      "kind": "interface",
-     "status": "-P--",
+     "status": "-PP-",
      "members": [
-      ["fromPoint", "so", "0100"],
-      ["x", "a", "0100"],
-      ["y", "a", "0100"],
-      ["z", "a", "0100"],
-      ["w", "a", "0100"],
-      ["matrixTransform", "o", "0100"],
-      ["toJSON", "o", "0100"]
+      ["fromPoint", "so", "0110"],
+      ["x", "a", "0110"],
+      ["y", "a", "0110"],
+      ["z", "a", "0110"],
+      ["w", "a", "0110"],
+      ["matrixTransform", "o", "0110"],
+      ["toJSON", "o", "0110"]
      ]
     },
     "DOMQuad": {
      "kind": "interface",
-     "status": "----",
+     "status": "--P-",
      "members": [
-      ["fromRect", "so", "0000"],
-      ["fromQuad", "so", "0000"],
-      ["p1", "a", "0000"],
-      ["p2", "a", "0000"],
-      ["p3", "a", "0000"],
-      ["p4", "a", "0000"],
-      ["getBounds", "o", "0000"],
-      ["toJSON", "o", "0000"]
+      ["fromRect", "so", "0010"],
+      ["fromQuad", "so", "0010"],
+      ["p1", "a", "0010"],
+      ["p2", "a", "0010"],
+      ["p3", "a", "0010"],
+      ["p4", "a", "0010"],
+      ["getBounds", "o", "0010"],
+      ["toJSON", "o", "0010"]
      ]
     },
     "DOMRect": {
@@ -6563,10 +6621,10 @@
     },
     "DOMRectList": {
      "kind": "interface",
-     "status": "----",
+     "status": "--P-",
      "members": [
-      ["length", "a", "0000"],
-      ["item", "o", "0000"]
+      ["length", "a", "0010"],
+      ["item", "o", "0010"]
      ]
     },
     "DOMRectReadOnly": {
@@ -6940,9 +6998,9 @@
      "kind": "interface",
      "status": "PPP-",
      "ctor": {
-      "warpdom@0.1.14": "TypeError: Illegal constructor",
+      "warpdom@0.2.0": "TypeError: Illegal constructor",
       "happy-dom@21.0.4": "TypeError: Illegal constructor",
-      "jsdom@31.0.1": "TypeError: Illegal constructor"
+      "jsdom@31.2.0": "TypeError: Illegal constructor"
      },
      "members": [
       ["define", "o", "1110"],
@@ -7466,7 +7524,7 @@
      "inherits": "HTMLElement",
      "status": "PPPP",
      "members": [
-      ["name", "a", "1000"],
+      ["name", "a", "1010"],
       ["open", "a", "1110"]
      ]
     },
@@ -7527,6 +7585,7 @@
       ["writingSuggestions", "a", "0000"],
       ["autocapitalize", "a", "0000"],
       ["autocorrect", "a", "0000"],
+      ["htmlCustomElementRegistry", "a", "0000"],
       ["innerText", "a", "1101"],
       ["outerText", "a", "1100"],
       ["attachInternals", "o", "1010"],
@@ -9409,11 +9468,11 @@
     "ToggleEvent": {
      "kind": "interface",
      "inherits": "Event",
-     "status": "----",
+     "status": "--P-",
      "members": [
-      ["oldState", "a", "0000"],
-      ["newState", "a", "0000"],
-      ["source", "a", "0000"]
+      ["oldState", "a", "0010"],
+      ["newState", "a", "0010"],
+      ["source", "a", "0010"]
      ]
     },
     "TrackEvent": {
@@ -11303,7 +11362,6 @@
      "kind": "interface",
      "status": "-N-N",
      "members": [
-      ["id", "a", "0000"],
       ["name", "a", "0101"],
       ["entryType", "a", "0101"],
       ["startTime", "a", "0101"],
@@ -11517,9 +11575,9 @@
     },
     "Element": {
      "members": [
-      ["setPointerCapture", "o", "0100"],
-      ["releasePointerCapture", "o", "0100"],
-      ["hasPointerCapture", "o", "0100"]
+      ["setPointerCapture", "o", "0110"],
+      ["releasePointerCapture", "o", "0110"],
+      ["hasPointerCapture", "o", "0110"]
      ]
     },
     "HTMLElement": {
@@ -13912,8 +13970,8 @@
       ["ariaActiveDescendantElement", "a", "0000"],
       ["ariaAtomic", "a", "1010"],
       ["ariaAutoComplete", "a", "1010"],
-      ["ariaBrailleLabel", "a", "1010"],
-      ["ariaBrailleRoleDescription", "a", "1010"],
+      ["ariaBrailleLabel", "a", "0010"],
+      ["ariaBrailleRoleDescription", "a", "0010"],
       ["ariaBusy", "a", "1010"],
       ["ariaChecked", "a", "1010"],
       ["ariaColCount", "a", "1010"],
@@ -17114,6 +17172,7 @@
      "status": "----",
      "members": [
       ["registerTool", "o", "0000"],
+      ["waitForToolsUntil", "o", "0000"],
       ["getTools", "o", "0000"],
       ["executeTool", "o", "0000"],
       ["ontoolchange", "a", "0000"],
@@ -18784,6 +18843,17 @@
       ["onredraw", "a", "0000"]
      ]
     },
+    "XRFisheyeLayer": {
+     "kind": "interface",
+     "inherits": "XRCompositionLayer",
+     "status": "----",
+     "members": [
+      ["space", "a", "0000"],
+      ["transform", "a", "0000"],
+      ["visibleFieldOfView", "a", "0000"],
+      ["onredraw", "a", "0000"]
+     ]
+    },
     "XRLayerEvent": {
      "kind": "interface",
      "inherits": "Event",
@@ -18798,7 +18868,8 @@
      "members": [
       ["createQuadLayer", "o", "0000"],
       ["createCylinderLayer", "o", "0000"],
-      ["createEquirectLayer", "o", "0000"]
+      ["createEquirectLayer", "o", "0000"],
+      ["createFisheyeLayer", "o", "0000"]
      ]
     },
     "XRProjectionLayer": {

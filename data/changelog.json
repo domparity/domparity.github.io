@@ -2,6 +2,167 @@
   "description": "What changed in the data, newest first: one entry per update (date, engine versions, featured status changes, Web IDL changes per engine, specs and interfaces added from @webref/idl). Appended by scripts/update.mjs; the site's What changed page is generated from it.",
   "entries": [
     {
+      "date": "2026-12-11",
+      "engines": [
+        {
+          "engine": "warpdom",
+          "from": "0.1.14",
+          "version": "0.2.0"
+        },
+        {
+          "engine": "happy-dom",
+          "version": "21.0.4"
+        },
+        {
+          "engine": "jsdom",
+          "from": "31.0.1",
+          "version": "31.2.0"
+        },
+        {
+          "engine": "linkedom",
+          "version": "0.18.15"
+        }
+      ],
+      "packages": [
+        {
+          "package": "@webref/idl",
+          "from": "3.87.1",
+          "to": "3.88.1"
+        }
+      ],
+      "featured": [
+        {
+          "engine": "jsdom",
+          "api": "match-media",
+          "title": "window.matchMedia()",
+          "from": "missing",
+          "to": "supported",
+          "nowPass": [
+            "all-matches",
+            "media-query-list"
+          ],
+          "nowFail": []
+        }
+      ],
+      "apisAdded": [],
+      "apisRemoved": [],
+      "idl": [
+        {
+          "engine": "warpdom",
+          "interfaces": 0,
+          "nowPresent": 0,
+          "nowMissing": 2,
+          "examples": {
+            "interfaces": [],
+            "nowPresent": [],
+            "nowMissing": [
+              "Element.ariaBrailleLabel",
+              "Element.ariaBrailleRoleDescription"
+            ]
+          }
+        },
+        {
+          "engine": "jsdom",
+          "interfaces": 9,
+          "nowPresent": 119,
+          "nowMissing": 0,
+          "examples": {
+            "interfaces": [
+              {
+                "name": "MediaQueryList",
+                "spec": "cssom-view",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "MediaQueryListEvent",
+                "spec": "cssom-view",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMMatrix",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMMatrixReadOnly",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMPoint",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMPointReadOnly",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMQuad",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "DOMRectList",
+                "spec": "geometry",
+                "from": "-",
+                "to": "P"
+              },
+              {
+                "name": "ToggleEvent",
+                "spec": "html",
+                "from": "-",
+                "to": "P"
+              }
+            ],
+            "nowPresent": [
+              "MediaQueryList.media",
+              "MediaQueryList.matches",
+              "MediaQueryList.addListener",
+              "MediaQueryList.removeListener",
+              "MediaQueryList.onchange",
+              "MediaQueryListEvent.media",
+              "MediaQueryListEvent.matches",
+              "Window.matchMedia",
+              "DOMMatrix.fromMatrix",
+              "DOMMatrix.fromFloat32Array",
+              "DOMMatrix.fromFloat64Array",
+              "DOMMatrix.a",
+              "DOMMatrix.b",
+              "DOMMatrix.c",
+              "DOMMatrix.d",
+              "DOMMatrix.e",
+              "DOMMatrix.f",
+              "DOMMatrix.m11",
+              "DOMMatrix.m12",
+              "DOMMatrix.m13"
+            ],
+            "nowMissing": []
+          }
+        }
+      ],
+      "specsAdded": [
+        {
+          "id": "css-overscroll",
+          "title": "CSS Overscroll Behavior Module Level 1",
+          "group": "rendering"
+        }
+      ],
+      "specsRemoved": [],
+      "interfacesAdded": 2,
+      "interfacesRemoved": 0,
+      "membersAdded": 31,
+      "membersRemoved": 1
+    },
+    {
       "date": "2026-11-23",
       "engines": [
         {

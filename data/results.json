@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-11-23T18:28:23.142Z",
+  "date": "2026-12-11T22:23:41.899Z",
   "node": "v22.23.3",
   "engines": [
     {
-      "key": "warpdom@0.1.14",
+      "key": "warpdom@0.2.0",
       "engine": "warpdom",
       "package": "warpdom",
-      "version": "0.1.14",
+      "version": "0.2.0",
       "setup": "createWindow({ url: 'http://localhost/' })"
     },
     {
@@ -18,10 +18,10 @@
       "setup": "new Window({ url: 'http://localhost/' })"
     },
     {
-      "key": "jsdom@31.0.1",
+      "key": "jsdom@31.2.0",
       "engine": "jsdom",
       "package": "jsdom",
-      "version": "31.0.1",
+      "version": "31.2.0",
       "setup": "new JSDOM(html, { url: 'http://localhost/', pretendToBeVisual: true })"
     },
     {
@@ -620,7 +620,7 @@
   ],
   "results": {
     "abort-signal": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -642,7 +642,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -667,7 +667,7 @@
       }
     },
     "computed-style": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -696,7 +696,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -716,7 +716,7 @@
       }
     },
     "constraint-validation": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -746,7 +746,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -768,7 +768,7 @@
       }
     },
     "crypto": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -789,7 +789,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -812,7 +812,7 @@
       }
     },
     "css-custom-properties": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "partial",
         "exists": true,
         "passed": [
@@ -845,7 +845,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -876,7 +876,7 @@
       }
     },
     "css-has": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -898,7 +898,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -922,7 +922,7 @@
       }
     },
     "custom-elements": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -944,7 +944,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -968,7 +968,7 @@
       }
     },
     "dialog": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -990,7 +990,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1006,7 +1006,7 @@
       }
     },
     "form-data": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1030,7 +1030,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1059,7 +1059,7 @@
       }
     },
     "inner-text": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1085,7 +1085,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1112,7 +1112,7 @@
       }
     },
     "intersection-observer": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1135,7 +1135,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1151,7 +1151,7 @@
       }
     },
     "match-media": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1168,10 +1168,13 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
-        "status": "missing",
-        "exists": false,
-        "passed": [],
+      "jsdom@31.2.0": {
+        "status": "supported",
+        "exists": true,
+        "passed": [
+          "all-matches",
+          "media-query-list"
+        ],
         "failed": [],
         "error": null
       },
@@ -1184,7 +1187,7 @@
       }
     },
     "mutation-observer": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1206,7 +1209,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1234,7 +1237,7 @@
       }
     },
     "request-animation-frame": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1258,7 +1261,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1277,7 +1280,7 @@
       }
     },
     "request-submit": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1299,7 +1302,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1319,7 +1322,7 @@
       }
     },
     "resize-observer": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1340,7 +1343,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1356,7 +1359,7 @@
       }
     },
     "scroll-into-view": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1372,7 +1375,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1388,7 +1391,7 @@
       }
     },
     "shadow-dom": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1421,7 +1424,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1462,7 +1465,7 @@
       }
     },
     "structured-clone": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1476,7 +1479,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1496,7 +1499,7 @@
       }
     },
     "text-encoder": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1517,7 +1520,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "supported",
         "exists": true,
         "passed": [
@@ -1540,7 +1543,7 @@
       }
     },
     "web-animations": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1557,7 +1560,7 @@
         "failed": [],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "missing",
         "exists": false,
         "passed": [],
@@ -1573,7 +1576,7 @@
       }
     },
     "window-scroll-to": {
-      "warpdom@0.1.14": {
+      "warpdom@0.2.0": {
         "status": "stub",
         "exists": true,
         "passed": [],
@@ -1611,7 +1614,7 @@
         ],
         "error": null
       },
-      "jsdom@31.0.1": {
+      "jsdom@31.2.0": {
         "status": "stub",
         "exists": true,
         "passed": [],
