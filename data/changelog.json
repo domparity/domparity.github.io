@@ -6,6 +6,44 @@
       "engines": [
         {
           "engine": "warpdom",
+          "version": "0.3.0"
+        },
+        {
+          "engine": "happy-dom",
+          "version": "21.0.4"
+        },
+        {
+          "engine": "jsdom",
+          "version": "31.3.0"
+        },
+        {
+          "engine": "linkedom",
+          "version": "0.18.15"
+        }
+      ],
+      "packages": [
+        {
+          "package": "@webref/idl",
+          "from": "3.88.2",
+          "to": "3.88.3"
+        }
+      ],
+      "featured": [],
+      "apisAdded": [],
+      "apisRemoved": [],
+      "idl": [],
+      "specsAdded": [],
+      "specsRemoved": [],
+      "interfacesAdded": 3,
+      "interfacesRemoved": 0,
+      "membersAdded": 35,
+      "membersRemoved": 11
+    },
+    {
+      "date": "2026-12-21",
+      "engines": [
+        {
+          "engine": "warpdom",
           "from": "0.2.0",
           "version": "0.3.0"
         },

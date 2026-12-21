@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "license": "CC BY 4.0",
- "date": "2026-12-21T13:31:36.419Z",
+ "date": "2026-12-21T15:46:40.656Z",
  "node": "v22.23.3",
  "webref": {
   "package": "@webref/idl",
-  "version": "3.88.2"
+  "version": "3.88.3"
  },
  "browserSpecs": {
   "package": "browser-specs",
@@ -1155,6 +1155,17 @@
       ["activeRangeStart", "a", "0000"],
       ["activeRangeEnd", "a", "0000"]
      ]
+    },
+    "TimelineTriggerRange": {
+     "kind": "interface",
+     "status": "----",
+     "members": [
+      ["timeline", "a", "0000"],
+      ["activationRangeStart", "a", "0000"],
+      ["activationRangeEnd", "a", "0000"],
+      ["activeRangeStart", "a", "0000"],
+      ["activeRangeEnd", "a", "0000"]
+     ]
     }
    }
   },
@@ -1939,10 +1950,30 @@
    "url": "https://wicg.github.io/container-timing/",
    "org": "W3C",
    "interfaces": {
+    "ContentfulPaint": {
+     "kind": "interface",
+     "inherits": "PerformanceEntry",
+     "status": "----",
+     "members": [
+      ["loadTime", "a", "0000"],
+      ["size", "a", "0000"],
+      ["naturalWidth", "a", "0000"],
+      ["naturalHeight", "a", "0000"],
+      ["id", "a", "0000"],
+      ["element", "a", "0000"],
+      ["url", "a", "0000"],
+      ["toJSON", "o", "0000"]
+     ]
+    },
     "HTMLElement": {
      "members": [
       ["containerTiming", "a", "0000"],
       ["containerTimingIgnore", "a", "0000"]
+     ]
+    },
+    "Performance": {
+     "members": [
+      ["getContainerTiming", "o", "0000"]
      ]
     },
     "PerformanceContainerTiming": {
@@ -1951,11 +1982,11 @@
      "status": "----",
      "members": [
       ["identifier", "a", "0000"],
-      ["intersectionRect", "a", "0000"],
-      ["size", "a", "0000"],
-      ["firstRenderTime", "a", "0000"],
-      ["lastPaintedElement", "a", "0000"],
       ["rootElement", "a", "0000"],
+      ["size", "a", "0000"],
+      ["largestNewElementPaint", "a", "0000"],
+      ["largestContentfulPaint", "a", "0000"],
+      ["firstContentfulPaint", "a", "0000"],
       ["toJSON", "o", "0000"]
      ]
     }
@@ -5229,7 +5260,6 @@
      "inherits": "PerformanceEntry",
      "status": "----",
      "members": [
-      ["renderTime", "a", "0000"],
       ["loadTime", "a", "0000"],
       ["intersectionRect", "a", "0000"],
       ["identifier", "a", "0000"],
@@ -10024,7 +10054,6 @@
      "status": "----",
      "members": [
       ["loadTime", "a", "0000"],
-      ["renderTime", "a", "0000"],
       ["size", "a", "0000"],
       ["id", "a", "0000"],
       ["url", "a", "0000"],
@@ -11231,34 +11260,46 @@
    "url": "https://w3c.github.io/paint-timing/",
    "org": "W3C",
    "interfaces": {
+    "ContentfulPaint": {
+     "members": [
+      ["paintTime", "a", "0000"],
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
+     ]
+    },
     "InteractionContentfulPaint": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "LargestContentfulPaint": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "PerformanceContainerTiming": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "PerformanceElementTiming": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "PerformanceLongAnimationFrameTiming": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "PerformancePaintTiming": {
@@ -11268,13 +11309,15 @@
      "members": [
       ["toJSON", "o", "0000"],
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     },
     "PerformanceSoftNavigation": {
      "members": [
       ["paintTime", "a", "0000"],
-      ["presentationTime", "a", "0000"]
+      ["presentationTime", "a", "0000"],
+      ["renderTime", "a", "0000"]
      ]
     }
    }
@@ -12272,8 +12315,8 @@
       ["responseEnd", "a", "0001"],
       ["workerRouterEvaluationStart", "a", "0000"],
       ["workerCacheLookupStart", "a", "0000"],
-      ["workerMatchedRouterSource", "a", "0000"],
-      ["workerFinalRouterSource", "a", "0000"],
+      ["workerMatchedSourceType", "a", "0000"],
+      ["workerFinalSourceType", "a", "0000"],
       ["transferSize", "a", "0001"],
       ["encodedBodySize", "a", "0001"],
       ["decodedBodySize", "a", "0001"],
@@ -17176,13 +17219,9 @@
      "inherits": "EventTarget",
      "status": "----",
      "members": [
-      ["registerTool", "o", "0000"],
-      ["waitForToolsUntil", "o", "0000"],
       ["getTools", "o", "0000"],
       ["executeTool", "o", "0000"],
-      ["ontoolchange", "a", "0000"],
-      ["ontoolactivated", "a", "0000"],
-      ["ontoolcancel", "a", "0000"]
+      ["ontoolchange", "a", "0000"]
      ]
     },
     "Tool": {
@@ -17213,6 +17252,22 @@
      "status": "----",
      "members": [
       ["toolName", "a", "0000"]
+     ]
+    },
+    "ToolManager": {
+     "kind": "interface",
+     "inherits": "EventTarget",
+     "status": "----",
+     "members": [
+      ["registerTool", "o", "0000"],
+      ["waitForToolsUntil", "o", "0000"],
+      ["ontoolactivated", "a", "0000"],
+      ["ontoolcancel", "a", "0000"]
+     ]
+    },
+    "Window": {
+     "members": [
+      ["toolManager", "a", "0000"]
      ]
     }
    }
@@ -19026,7 +19081,8 @@
       ["minimize", "o", "0000"],
       ["maximize", "o", "0000"],
       ["restore", "o", "0000"],
-      ["setResizable", "o", "0000"]
+      ["setResizable", "o", "0000"],
+      ["alwaysOnTopPopup", "a", "0000"]
      ]
     }
    }
