@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "license": "CC BY 4.0",
- "date": "2026-12-15T02:10:48.956Z",
+ "date": "2026-12-21T13:31:36.419Z",
  "node": "v22.23.3",
  "webref": {
   "package": "@webref/idl",
@@ -13,9 +13,9 @@
  },
  "engines": [
   {
-   "key": "warpdom@0.2.0",
+   "key": "warpdom@0.3.0",
    "engine": "warpdom",
-   "version": "0.2.0"
+   "version": "0.3.0"
   },
   {
    "key": "happy-dom@21.0.4",
@@ -6997,7 +6997,7 @@
      "kind": "interface",
      "status": "PPP-",
      "ctor": {
-      "warpdom@0.2.0": "TypeError: Illegal constructor",
+      "warpdom@0.3.0": "TypeError: Illegal constructor",
       "happy-dom@21.0.4": "TypeError: Illegal constructor",
       "jsdom@31.3.0": "TypeError: Illegal constructor"
      },
