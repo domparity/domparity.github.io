@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "license": "CC BY 4.0",
- "date": "2026-12-21T15:46:40.656Z",
+ "date": "2026-12-28T13:58:48.610Z",
  "node": "v22.23.3",
  "webref": {
   "package": "@webref/idl",
@@ -2184,87 +2184,87 @@
     "CSSPositionTryDescriptors": {
      "kind": "interface",
      "inherits": "CSSStyleDeclaration",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["margin", "a", "0010"],
-      ["marginTop", "a", "0010"],
-      ["marginRight", "a", "0010"],
-      ["marginBottom", "a", "0010"],
-      ["marginLeft", "a", "0010"],
-      ["marginBlock", "a", "0010"],
-      ["marginBlockStart", "a", "0010"],
-      ["marginBlockEnd", "a", "0010"],
-      ["marginInline", "a", "0010"],
-      ["marginInlineStart", "a", "0010"],
-      ["marginInlineEnd", "a", "0010"],
-      ["margin-top", "a", "0010"],
-      ["margin-right", "a", "0010"],
-      ["margin-bottom", "a", "0010"],
-      ["margin-left", "a", "0010"],
-      ["margin-block", "a", "0010"],
-      ["margin-block-start", "a", "0010"],
-      ["margin-block-end", "a", "0010"],
-      ["margin-inline", "a", "0010"],
-      ["margin-inline-start", "a", "0010"],
-      ["margin-inline-end", "a", "0010"],
-      ["inset", "a", "0010"],
-      ["insetBlock", "a", "0010"],
-      ["insetBlockStart", "a", "0010"],
-      ["insetBlockEnd", "a", "0010"],
-      ["insetInline", "a", "0010"],
-      ["insetInlineStart", "a", "0010"],
-      ["insetInlineEnd", "a", "0010"],
-      ["top", "a", "0010"],
-      ["left", "a", "0010"],
-      ["right", "a", "0010"],
-      ["bottom", "a", "0010"],
-      ["inset-block", "a", "0010"],
-      ["inset-block-start", "a", "0010"],
-      ["inset-block-end", "a", "0010"],
-      ["inset-inline", "a", "0010"],
-      ["inset-inline-start", "a", "0010"],
-      ["inset-inline-end", "a", "0010"],
-      ["width", "a", "0010"],
-      ["minWidth", "a", "0010"],
-      ["maxWidth", "a", "0010"],
-      ["height", "a", "0010"],
-      ["minHeight", "a", "0010"],
-      ["maxHeight", "a", "0010"],
-      ["blockSize", "a", "0010"],
-      ["minBlockSize", "a", "0010"],
-      ["maxBlockSize", "a", "0010"],
-      ["inlineSize", "a", "0010"],
-      ["minInlineSize", "a", "0010"],
-      ["maxInlineSize", "a", "0010"],
-      ["min-width", "a", "0010"],
-      ["max-width", "a", "0010"],
-      ["min-height", "a", "0010"],
-      ["max-height", "a", "0010"],
-      ["block-size", "a", "0010"],
-      ["min-block-size", "a", "0010"],
-      ["max-block-size", "a", "0010"],
-      ["inline-size", "a", "0010"],
-      ["min-inline-size", "a", "0010"],
-      ["max-inline-size", "a", "0010"],
-      ["placeSelf", "a", "0010"],
-      ["alignSelf", "a", "0010"],
-      ["justifySelf", "a", "0010"],
-      ["place-self", "a", "0010"],
-      ["align-self", "a", "0010"],
-      ["justify-self", "a", "0010"],
-      ["positionAnchor", "a", "0010"],
-      ["position-anchor", "a", "0010"],
-      ["positionArea", "a", "0010"],
-      ["position-area", "a", "0010"]
+      ["margin", "a", "1010"],
+      ["marginTop", "a", "1010"],
+      ["marginRight", "a", "1010"],
+      ["marginBottom", "a", "1010"],
+      ["marginLeft", "a", "1010"],
+      ["marginBlock", "a", "1010"],
+      ["marginBlockStart", "a", "1010"],
+      ["marginBlockEnd", "a", "1010"],
+      ["marginInline", "a", "1010"],
+      ["marginInlineStart", "a", "1010"],
+      ["marginInlineEnd", "a", "1010"],
+      ["margin-top", "a", "1010"],
+      ["margin-right", "a", "1010"],
+      ["margin-bottom", "a", "1010"],
+      ["margin-left", "a", "1010"],
+      ["margin-block", "a", "1010"],
+      ["margin-block-start", "a", "1010"],
+      ["margin-block-end", "a", "1010"],
+      ["margin-inline", "a", "1010"],
+      ["margin-inline-start", "a", "1010"],
+      ["margin-inline-end", "a", "1010"],
+      ["inset", "a", "1010"],
+      ["insetBlock", "a", "1010"],
+      ["insetBlockStart", "a", "1010"],
+      ["insetBlockEnd", "a", "1010"],
+      ["insetInline", "a", "1010"],
+      ["insetInlineStart", "a", "1010"],
+      ["insetInlineEnd", "a", "1010"],
+      ["top", "a", "1010"],
+      ["left", "a", "1010"],
+      ["right", "a", "1010"],
+      ["bottom", "a", "1010"],
+      ["inset-block", "a", "1010"],
+      ["inset-block-start", "a", "1010"],
+      ["inset-block-end", "a", "1010"],
+      ["inset-inline", "a", "1010"],
+      ["inset-inline-start", "a", "1010"],
+      ["inset-inline-end", "a", "1010"],
+      ["width", "a", "1010"],
+      ["minWidth", "a", "1010"],
+      ["maxWidth", "a", "1010"],
+      ["height", "a", "1010"],
+      ["minHeight", "a", "1010"],
+      ["maxHeight", "a", "1010"],
+      ["blockSize", "a", "1010"],
+      ["minBlockSize", "a", "1010"],
+      ["maxBlockSize", "a", "1010"],
+      ["inlineSize", "a", "1010"],
+      ["minInlineSize", "a", "1010"],
+      ["maxInlineSize", "a", "1010"],
+      ["min-width", "a", "1010"],
+      ["max-width", "a", "1010"],
+      ["min-height", "a", "1010"],
+      ["max-height", "a", "1010"],
+      ["block-size", "a", "1010"],
+      ["min-block-size", "a", "1010"],
+      ["max-block-size", "a", "1010"],
+      ["inline-size", "a", "1010"],
+      ["min-inline-size", "a", "1010"],
+      ["max-inline-size", "a", "1010"],
+      ["placeSelf", "a", "1010"],
+      ["alignSelf", "a", "1010"],
+      ["justifySelf", "a", "1010"],
+      ["place-self", "a", "1010"],
+      ["align-self", "a", "1010"],
+      ["justify-self", "a", "1010"],
+      ["positionAnchor", "a", "1010"],
+      ["position-anchor", "a", "1010"],
+      ["positionArea", "a", "1010"],
+      ["position-area", "a", "1010"]
      ]
     },
     "CSSPositionTryRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["name", "a", "0010"],
-      ["style", "a", "0010"]
+      ["name", "a", "1010"],
+      ["style", "a", "1010"]
      ]
     }
    }
@@ -2513,7 +2513,7 @@
      "members": [
       ["containerName", "a", "1010"],
       ["containerQuery", "a", "1010"],
-      ["conditions", "a", "0010"]
+      ["conditions", "a", "1010"]
      ]
     },
     "CSSSupportsConditionRule": {
@@ -2724,9 +2724,9 @@
     "CSSFontFeatureValuesRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["fontFamily", "a", "0010"],
+      ["fontFamily", "a", "1010"],
       ["annotation", "a", "0000"],
       ["ornaments", "a", "0000"],
       ["stylistic", "a", "0000"],
@@ -2738,12 +2738,12 @@
     "CSSFontPaletteValuesRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["name", "a", "0010"],
-      ["fontFamily", "a", "0010"],
-      ["basePalette", "a", "0010"],
-      ["overrideColors", "a", "0010"]
+      ["name", "a", "1010"],
+      ["fontFamily", "a", "1010"],
+      ["basePalette", "a", "1010"],
+      ["overrideColors", "a", "1010"]
      ]
     },
     "CSSRule": {
@@ -2761,49 +2761,49 @@
     "CSSFontFaceDescriptors": {
      "kind": "interface",
      "inherits": "CSSStyleDeclaration",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["src", "a", "0010"],
-      ["fontFamily", "a", "0010"],
-      ["font-family", "a", "0010"],
-      ["fontStyle", "a", "0010"],
-      ["font-style", "a", "0010"],
-      ["fontWeight", "a", "0010"],
-      ["font-weight", "a", "0010"],
-      ["fontStretch", "a", "0010"],
-      ["font-stretch", "a", "0010"],
-      ["fontWidth", "a", "0010"],
-      ["font-width", "a", "0010"],
-      ["fontSize", "a", "0010"],
-      ["font-size", "a", "0010"],
-      ["sizeAdjust", "a", "0010"],
-      ["size-adjust", "a", "0010"],
-      ["unicodeRange", "a", "0010"],
-      ["unicode-range", "a", "0010"],
-      ["fontFeatureSettings", "a", "0010"],
-      ["font-feature-settings", "a", "0010"],
-      ["fontVariationSettings", "a", "0010"],
-      ["font-variation-settings", "a", "0010"],
-      ["fontNamedInstance", "a", "0010"],
-      ["font-named-instance", "a", "0010"],
-      ["fontDisplay", "a", "0010"],
-      ["font-display", "a", "0010"],
-      ["fontLanguageOverride", "a", "0010"],
-      ["font-language-override", "a", "0010"],
-      ["ascentOverride", "a", "0010"],
-      ["ascent-override", "a", "0010"],
-      ["descentOverride", "a", "0010"],
-      ["descent-override", "a", "0010"],
-      ["lineGapOverride", "a", "0010"],
-      ["line-gap-override", "a", "0010"],
-      ["superscriptPositionOverride", "a", "0010"],
-      ["superscript-position-override", "a", "0010"],
-      ["subscriptPositionOverride", "a", "0010"],
-      ["subscript-position-override", "a", "0010"],
-      ["superscriptSizeOverride", "a", "0010"],
-      ["superscript-size-override", "a", "0010"],
-      ["subscriptSizeOverride", "a", "0010"],
-      ["subscript-size-override", "a", "0010"]
+      ["src", "a", "1010"],
+      ["fontFamily", "a", "1010"],
+      ["font-family", "a", "1010"],
+      ["fontStyle", "a", "1010"],
+      ["font-style", "a", "1010"],
+      ["fontWeight", "a", "1010"],
+      ["font-weight", "a", "1010"],
+      ["fontStretch", "a", "1010"],
+      ["font-stretch", "a", "1010"],
+      ["fontWidth", "a", "1010"],
+      ["font-width", "a", "1010"],
+      ["fontSize", "a", "1010"],
+      ["font-size", "a", "1010"],
+      ["sizeAdjust", "a", "1010"],
+      ["size-adjust", "a", "1010"],
+      ["unicodeRange", "a", "1010"],
+      ["unicode-range", "a", "1010"],
+      ["fontFeatureSettings", "a", "1010"],
+      ["font-feature-settings", "a", "1010"],
+      ["fontVariationSettings", "a", "1010"],
+      ["font-variation-settings", "a", "1010"],
+      ["fontNamedInstance", "a", "1010"],
+      ["font-named-instance", "a", "1010"],
+      ["fontDisplay", "a", "1010"],
+      ["font-display", "a", "1010"],
+      ["fontLanguageOverride", "a", "1010"],
+      ["font-language-override", "a", "1010"],
+      ["ascentOverride", "a", "1010"],
+      ["ascent-override", "a", "1010"],
+      ["descentOverride", "a", "1010"],
+      ["descent-override", "a", "1010"],
+      ["lineGapOverride", "a", "1010"],
+      ["line-gap-override", "a", "1010"],
+      ["superscriptPositionOverride", "a", "1010"],
+      ["superscript-position-override", "a", "1010"],
+      ["subscriptPositionOverride", "a", "1010"],
+      ["subscript-position-override", "a", "1010"],
+      ["superscriptSizeOverride", "a", "1010"],
+      ["superscript-size-override", "a", "1010"],
+      ["subscriptSizeOverride", "a", "1010"],
+      ["subscript-size-override", "a", "1010"]
      ]
     },
     "CSSFontFaceRule": {
@@ -2953,27 +2953,27 @@
     "CSSFunctionDeclarations": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["style", "a", "0010"]
+      ["style", "a", "1010"]
      ]
     },
     "CSSFunctionDescriptors": {
      "kind": "interface",
      "inherits": "CSSStyleDeclaration",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["result", "a", "0010"]
+      ["result", "a", "1010"]
      ]
     },
     "CSSFunctionRule": {
      "kind": "interface",
      "inherits": "CSSGroupingRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["name", "a", "0010"],
-      ["getParameters", "o", "0010"],
-      ["returnType", "a", "0010"]
+      ["name", "a", "1010"],
+      ["getParameters", "o", "1010"],
+      ["returnType", "a", "1010"]
      ]
     },
     "CSSMixinRule": {
@@ -3186,18 +3186,18 @@
    "interfaces": {
     "CSS": {
      "members": [
-      ["registerProperty", "o", "0010"]
+      ["registerProperty", "o", "1010"]
      ]
     },
     "CSSPropertyRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["name", "a", "0010"],
-      ["syntax", "a", "0010"],
-      ["inherits", "a", "0010"],
-      ["initialValue", "a", "0010"]
+      ["name", "a", "1010"],
+      ["syntax", "a", "1010"],
+      ["inherits", "a", "1010"],
+      ["initialValue", "a", "1010"]
      ]
     }
    }
@@ -3209,13 +3209,13 @@
    "interfaces": {
     "CSSPseudoElement": {
      "kind": "interface",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["type", "a", "0010"],
-      ["element", "a", "0010"],
-      ["parent", "a", "0010"],
-      ["selectorText", "a", "0010"],
-      ["pseudo", "o", "0010"]
+      ["type", "a", "1010"],
+      ["element", "a", "1010"],
+      ["parent", "a", "1010"],
+      ["selectorText", "a", "1010"],
+      ["pseudo", "o", "1010"]
      ]
     },
     "Element": {
@@ -3326,7 +3326,7 @@
    "interfaces": {
     "Element": {
      "members": [
-      ["part", "a", "0010"]
+      ["part", "a", "1010"]
      ]
     }
    }
@@ -3408,7 +3408,7 @@
     "CSSStartingStyleRule": {
      "kind": "interface",
      "inherits": "CSSGroupingRule",
-     "status": "--P-"
+     "status": "P-P-"
     },
     "CSSTransition": {
      "kind": "interface",
@@ -3897,10 +3897,10 @@
     "CSSViewTransitionRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["navigation", "a", "0010"],
-      ["types", "a", "0010"]
+      ["navigation", "a", "1010"],
+      ["types", "a", "1010"]
      ]
     },
     "Document": {
@@ -4002,10 +4002,10 @@
     "CSSMarginRule": {
      "kind": "interface",
      "inherits": "CSSRule",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["name", "a", "0010"],
-      ["style", "a", "0010"]
+      ["name", "a", "1010"],
+      ["style", "a", "1010"]
      ]
     },
     "CSSNamespaceRule": {
@@ -4020,22 +4020,22 @@
     "CSSPageDescriptors": {
      "kind": "interface",
      "inherits": "CSSStyleDeclaration",
-     "status": "--P-",
+     "status": "P-P-",
      "members": [
-      ["margin", "a", "0010"],
-      ["marginTop", "a", "0010"],
-      ["marginRight", "a", "0010"],
-      ["marginBottom", "a", "0010"],
-      ["marginLeft", "a", "0010"],
-      ["margin-top", "a", "0010"],
-      ["margin-right", "a", "0010"],
-      ["margin-bottom", "a", "0010"],
-      ["margin-left", "a", "0010"],
-      ["size", "a", "0010"],
-      ["pageOrientation", "a", "0010"],
-      ["page-orientation", "a", "0010"],
-      ["marks", "a", "0010"],
-      ["bleed", "a", "0010"]
+      ["margin", "a", "1010"],
+      ["marginTop", "a", "1010"],
+      ["marginRight", "a", "1010"],
+      ["marginBottom", "a", "1010"],
+      ["marginLeft", "a", "1010"],
+      ["margin-top", "a", "1010"],
+      ["margin-right", "a", "1010"],
+      ["margin-bottom", "a", "1010"],
+      ["margin-left", "a", "1010"],
+      ["size", "a", "1010"],
+      ["pageOrientation", "a", "1010"],
+      ["page-orientation", "a", "1010"],
+      ["marks", "a", "1010"],
+      ["bleed", "a", "1010"]
      ]
     },
     "CSSPageRule": {
@@ -4123,7 +4123,7 @@
     "Document": {
      "members": [
       ["styleSheets", "a", "1110"],
-      ["adoptedStyleSheets", "a", "0110"]
+      ["adoptedStyleSheets", "a", "1110"]
      ]
     },
     "HTMLElement": {
@@ -4165,8 +4165,8 @@
     },
     "ShadowRoot": {
      "members": [
-      ["styleSheets", "a", "0010"],
-      ["adoptedStyleSheets", "a", "0110"]
+      ["styleSheets", "a", "1010"],
+      ["adoptedStyleSheets", "a", "1110"]
      ]
     },
     "StyleSheet": {
@@ -8329,7 +8329,7 @@
       ["type", "a", "1111"],
       ["src", "a", "1111"],
       ["noModule", "a", "1100"],
-      ["async", "a", "0111"],
+      ["async", "a", "1111"],
       ["defer", "a", "1111"],
       ["blocking", "a", "1100"],
       ["crossOrigin", "a", "1111"],
@@ -9712,7 +9712,7 @@
       ["origin", "a", "1010"],
       ["isSecureContext", "a", "0000"],
       ["crossOriginIsolated", "a", "0000"],
-      ["reportError", "o", "0010"],
+      ["reportError", "o", "1010"],
       ["btoa", "o", "1111"],
       ["atob", "o", "1111"],
       ["setTimeout", "o", "1111"],
@@ -14018,8 +14018,8 @@
       ["ariaActiveDescendantElement", "a", "0000"],
       ["ariaAtomic", "a", "1010"],
       ["ariaAutoComplete", "a", "1010"],
-      ["ariaBrailleLabel", "a", "0010"],
-      ["ariaBrailleRoleDescription", "a", "0010"],
+      ["ariaBrailleLabel", "a", "1010"],
+      ["ariaBrailleRoleDescription", "a", "1010"],
       ["ariaBusy", "a", "1010"],
       ["ariaChecked", "a", "1010"],
       ["ariaColCount", "a", "1010"],
@@ -14075,8 +14075,8 @@
       ["ariaActiveDescendantElement", "a", "0000"],
       ["ariaAtomic", "a", "1010"],
       ["ariaAutoComplete", "a", "1010"],
-      ["ariaBrailleLabel", "a", "0010"],
-      ["ariaBrailleRoleDescription", "a", "0010"],
+      ["ariaBrailleLabel", "a", "1010"],
+      ["ariaBrailleRoleDescription", "a", "1010"],
       ["ariaBusy", "a", "1010"],
       ["ariaChecked", "a", "1010"],
       ["ariaColCount", "a", "1010"],
