@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-21T15:46:38.546Z",
+  "date": "2026-12-28T13:58:47.026Z",
   "node": "v22.23.3",
   "engines": [
     {
@@ -8,7 +8,7 @@
       "engine": "warpdom",
       "package": "warpdom",
       "version": "0.3.0",
-      "setup": "createWindow({ url: 'http://localhost/' })"
+      "setup": "createWindow({ url: 'http://localhost/', jsdom: '31.3.0' })"
     },
     {
       "key": "happy-dom@21.0.4",
@@ -813,18 +813,14 @@
     },
     "css-custom-properties": {
       "warpdom@0.3.0": {
-        "status": "partial",
+        "status": "supported",
         "exists": true,
         "passed": [
           "inline-roundtrip",
-          "computed-inherited"
+          "computed-inherited",
+          "var-substitution"
         ],
-        "failed": [
-          {
-            "id": "var-substitution",
-            "error": "computed color: expected \"rgb(255, 0, 0)\", got \"var(--c)\""
-          }
-        ],
+        "failed": [],
         "error": null
       },
       "happy-dom@21.0.4": {
