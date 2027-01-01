@@ -9,13 +9,13 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const SOURCE = {
   description:
-    "Web Platform Tests run by warpdom's WPT workflow (wpt.yml) on GitHub-hosted runners at the newest WPT commit: the 17 areas a test DOM is expected to cover (21 jobs, encoding split in six), merged with the workflow's own merge and summary scripts.",
+    "Web Platform Tests run by warpdom's WPT workflow (wpt.yml) on GitHub-hosted runners at the newest WPT commit: the 18 areas a test DOM is expected to cover (22 jobs, encoding split in six), merged with the workflow's own merge and summary scripts.",
   repository: 'https://github.com/sonukapoor/warpdom',
-  file: 'docs/research/data/wpt/ci-2026-10-19-9d1498b/summary.md',
-  githubRun: '39189276229',
-  wptCommit: '6cd3f1c39e2aec3d58f140aa0ff2991d79eb9991',
-  wptCommitUrl: 'https://github.com/web-platform-tests/wpt/tree/6cd3f1c39e2aec3d58f140aa0ff2991d79eb9991',
-  date: '2026-10-19',
+  file: 'docs/research/data/wpt/ci-2026-12-30-cc20df6/summary.md',
+  githubRun: '52779080514',
+  wptCommit: '70b4854e7f37705a169be05bd59b816d4fc5aeaa',
+  wptCommitUrl: 'https://github.com/web-platform-tests/wpt/tree/70b4854e7f37705a169be05bd59b816d4fc5aeaa',
+  date: '2026-12-30',
   areas: [
     'dom',
     'domparsing',
@@ -34,19 +34,23 @@ const SOURCE = {
     'resize-observer',
     'intersection-observer',
     'web-animations/interfaces',
+    'xhr',
   ],
   node: 'v22.23.3',
   caveat:
-    "warpdom was worked on against the first four areas (dom, domparsing, html/dom and css/cssom; 87.4% vs jsdom 80.5% there in the 2026-10-13 run, GitHub Actions run 38427179332), so those are not an independent check of it. Neither engine implements WebCrypto's subtle, the resize and intersection observers or Web Animations, which keeps both totals low. The versions run here can be older than the probed versions on the other pages.",
+    "warpdom ran from its main branch (commit cc20df6, 53 commits after the 0.3.0 release the other pages probe) with the jsdom option set to 31.3.0, as on the other pages; warpdom treats that as 31.0.1, the newest jsdom it models. It was worked on against the first four areas (dom, domparsing, html/dom and css/cssom), so those are not an independent check of it. Neither engine implements WebCrypto's subtle, the resize and intersection observers or Web Animations (warpdom has the observers and Web Animations only behind an option the runner does not set), which keeps both totals low. Most xhr tests need WPT's server, which the runner does not have. happy-dom and linkedom are not measured: the runner supports only warpdom and jsdom.",
   notes:
-    'Subtests that the runner cannot run outside a browser (testdriver, tentative tests) are skipped for every engine alike. "Pass rate" is passed subtests / subtests; "score" averages the per-file pass fraction, so large files weigh less. Subtest counts can differ between engines when a test file stops early in one of them: the Subtests column is warpdom\'s, and each engine\'s rate is over its own count (jsdom stops early in several WebCryptoAPI files, so it has 176,171 subtests in total to warpdom\'s 186,857).',
+    'Subtests that the runner cannot run outside a browser (testdriver, tentative tests) are skipped for every engine alike. "Pass rate" is passed subtests / subtests; "score" averages the per-file pass fraction, so large files weigh less. Subtest counts can differ between engines when a test file stops early in one of them: the Subtests column is warpdom\'s, and each engine\'s rate is over its own count (jsdom stops early in several WebCryptoAPI files, so it has 181,408 subtests in total to warpdom\'s 192,060).',
 };
 
 // In the site's engine order (src/order.mjs).
 const ENGINES = {
-  warpdom: { version: 'commit 9d1498b (main, 2026-10-18, one commit after the 0.1.5 release)', measured: true },
+  warpdom: {
+    version: 'commit cc20df6 (main, 2026-12-30, after the 0.3.0 release), run with jsdom: 31.3.0',
+    measured: true,
+  },
   'happy-dom': { version: null, measured: false },
-  jsdom: { version: '30.1.2', measured: true },
+  jsdom: { version: '31.3.0', measured: true },
   linkedom: { version: null, measured: false },
 };
 

@@ -1,13 +1,13 @@
 {
   "license": "CC BY 4.0",
   "source": {
-    "description": "Web Platform Tests run by warpdom's WPT workflow (wpt.yml) on GitHub-hosted runners at the newest WPT commit: the 17 areas a test DOM is expected to cover (21 jobs, encoding split in six), merged with the workflow's own merge and summary scripts.",
+    "description": "Web Platform Tests run by warpdom's WPT workflow (wpt.yml) on GitHub-hosted runners at the newest WPT commit: the 18 areas a test DOM is expected to cover (22 jobs, encoding split in six), merged with the workflow's own merge and summary scripts.",
     "repository": "https://github.com/sonukapoor/warpdom",
-    "file": "docs/research/data/wpt/ci-2026-10-19-9d1498b/summary.md",
-    "githubRun": "39189276229",
-    "wptCommit": "6cd3f1c39e2aec3d58f140aa0ff2991d79eb9991",
-    "wptCommitUrl": "https://github.com/web-platform-tests/wpt/tree/6cd3f1c39e2aec3d58f140aa0ff2991d79eb9991",
-    "date": "2026-10-19",
+    "file": "docs/research/data/wpt/ci-2026-12-30-cc20df6/summary.md",
+    "githubRun": "52779080514",
+    "wptCommit": "70b4854e7f37705a169be05bd59b816d4fc5aeaa",
+    "wptCommitUrl": "https://github.com/web-platform-tests/wpt/tree/70b4854e7f37705a169be05bd59b816d4fc5aeaa",
+    "date": "2026-12-30",
     "areas": [
       "dom",
       "domparsing",
@@ -25,15 +25,16 @@
       "user-timing",
       "resize-observer",
       "intersection-observer",
-      "web-animations/interfaces"
+      "web-animations/interfaces",
+      "xhr"
     ],
     "node": "v22.23.3",
-    "caveat": "warpdom was worked on against the first four areas (dom, domparsing, html/dom and css/cssom; 87.4% vs jsdom 80.5% there in the 2026-10-13 run, GitHub Actions run 38427179332), so those are not an independent check of it. Neither engine implements WebCrypto's subtle, the resize and intersection observers or Web Animations, which keeps both totals low. The versions run here can be older than the probed versions on the other pages.",
-    "notes": "Subtests that the runner cannot run outside a browser (testdriver, tentative tests) are skipped for every engine alike. \"Pass rate\" is passed subtests / subtests; \"score\" averages the per-file pass fraction, so large files weigh less. Subtest counts can differ between engines when a test file stops early in one of them: the Subtests column is warpdom's, and each engine's rate is over its own count (jsdom stops early in several WebCryptoAPI files, so it has 176,171 subtests in total to warpdom's 186,857)."
+    "caveat": "warpdom ran from its main branch (commit cc20df6, 53 commits after the 0.3.0 release the other pages probe) with the jsdom option set to 31.3.0, as on the other pages; warpdom treats that as 31.0.1, the newest jsdom it models. It was worked on against the first four areas (dom, domparsing, html/dom and css/cssom), so those are not an independent check of it. Neither engine implements WebCrypto's subtle, the resize and intersection observers or Web Animations (warpdom has the observers and Web Animations only behind an option the runner does not set), which keeps both totals low. Most xhr tests need WPT's server, which the runner does not have. happy-dom and linkedom are not measured: the runner supports only warpdom and jsdom.",
+    "notes": "Subtests that the runner cannot run outside a browser (testdriver, tentative tests) are skipped for every engine alike. \"Pass rate\" is passed subtests / subtests; \"score\" averages the per-file pass fraction, so large files weigh less. Subtest counts can differ between engines when a test file stops early in one of them: the Subtests column is warpdom's, and each engine's rate is over its own count (jsdom stops early in several WebCryptoAPI files, so it has 181,408 subtests in total to warpdom's 192,060)."
   },
   "engines": {
     "warpdom": {
-      "version": "commit 9d1498b (main, 2026-10-18, one commit after the 0.1.5 release)",
+      "version": "commit cc20df6 (main, 2026-12-30, after the 0.3.0 release), run with jsdom: 31.3.0",
       "measured": true,
       "areas": [
         {
@@ -41,7 +42,7 @@
           "files": 6,
           "filesAllPass": 2,
           "subtests": 204,
-          "passed": 180
+          "passed": 176
         },
         {
           "area": "FileAPI/BlobURL",
@@ -60,9 +61,9 @@
         {
           "area": "FileAPI/blob",
           "files": 14,
-          "filesAllPass": 8,
-          "subtests": 325,
-          "passed": 304
+          "filesAllPass": 9,
+          "subtests": 329,
+          "passed": 309
         },
         {
           "area": "FileAPI/file",
@@ -80,10 +81,10 @@
         },
         {
           "area": "FileAPI/reading-data-section",
-          "files": 14,
-          "filesAllPass": 12,
-          "subtests": 51,
-          "passed": 48
+          "files": 15,
+          "filesAllPass": 13,
+          "subtests": 55,
+          "passed": 52
         },
         {
           "area": "FileAPI/url",
@@ -115,9 +116,9 @@
         },
         {
           "area": "WebCryptoAPI/encrypt_decrypt",
-          "files": 5,
+          "files": 6,
           "filesAllPass": 0,
-          "subtests": 5,
+          "subtests": 26,
           "passed": 0
         },
         {
@@ -129,9 +130,9 @@
         },
         {
           "area": "WebCryptoAPI/import_export",
-          "files": 11,
+          "files": 12,
           "filesAllPass": 0,
-          "subtests": 5318,
+          "subtests": 5319,
           "passed": 34
         },
         {
@@ -178,24 +179,24 @@
         },
         {
           "area": "css/cssom-view",
-          "files": 221,
+          "files": 231,
           "filesAllPass": 32,
-          "subtests": 2464,
+          "subtests": 2507,
           "passed": 606
         },
         {
           "area": "css/cssom",
-          "files": 252,
-          "filesAllPass": 128,
-          "subtests": 4339,
-          "passed": 2882
+          "files": 267,
+          "filesAllPass": 177,
+          "subtests": 4406,
+          "passed": 3403
         },
         {
           "area": "dom",
           "files": 11,
           "filesAllPass": 8,
-          "subtests": 2119,
-          "passed": 2006
+          "subtests": 2128,
+          "passed": 1998
         },
         {
           "area": "dom/abort",
@@ -213,10 +214,10 @@
         },
         {
           "area": "dom/events",
-          "files": 91,
+          "files": 93,
           "filesAllPass": 68,
-          "subtests": 715,
-          "passed": 602
+          "subtests": 738,
+          "passed": 621
         },
         {
           "area": "dom/lists",
@@ -227,38 +228,38 @@
         },
         {
           "area": "dom/nodes",
-          "files": 355,
-          "filesAllPass": 253,
-          "subtests": 9956,
-          "passed": 7222
+          "files": 385,
+          "filesAllPass": 257,
+          "subtests": 10913,
+          "passed": 7274
         },
         {
           "area": "dom/ranges",
           "files": 46,
-          "filesAllPass": 41,
-          "subtests": 44494,
-          "passed": 40318
+          "filesAllPass": 40,
+          "subtests": 44496,
+          "passed": 40319
         },
         {
           "area": "dom/traversal",
           "files": 17,
           "filesAllPass": 15,
-          "subtests": 1607,
-          "passed": 1595
+          "subtests": 1609,
+          "passed": 1597
         },
         {
           "area": "domparsing",
-          "files": 45,
-          "filesAllPass": 24,
-          "subtests": 1127,
-          "passed": 341
+          "files": 90,
+          "filesAllPass": 25,
+          "subtests": 2643,
+          "passed": 482
         },
         {
           "area": "encoding",
-          "files": 46,
-          "filesAllPass": 31,
-          "subtests": 12061,
-          "passed": 11622
+          "files": 49,
+          "filesAllPass": 36,
+          "subtests": 12121,
+          "passed": 11848
         },
         {
           "area": "encoding/legacy-mb-japanese",
@@ -292,57 +293,57 @@
           "area": "encoding/streams",
           "files": 13,
           "filesAllPass": 11,
-          "subtests": 119,
-          "passed": 114
+          "subtests": 126,
+          "passed": 121
         },
         {
           "area": "hr-time",
-          "files": 13,
+          "files": 18,
           "filesAllPass": 2,
-          "subtests": 48,
-          "passed": 36
+          "subtests": 63,
+          "passed": 38
         },
         {
           "area": "html/dom",
-          "files": 143,
-          "filesAllPass": 103,
-          "subtests": 69364,
-          "passed": 61202
+          "files": 148,
+          "filesAllPass": 107,
+          "subtests": 69561,
+          "passed": 61333
         },
         {
           "area": "html/semantics",
-          "files": 424,
-          "filesAllPass": 210,
-          "subtests": 4954,
-          "passed": 3498
+          "files": 456,
+          "filesAllPass": 269,
+          "subtests": 5145,
+          "passed": 4102
         },
         {
           "area": "intersection-observer",
-          "files": 112,
+          "files": 116,
           "filesAllPass": 0,
-          "subtests": 197,
+          "subtests": 216,
           "passed": 5
         },
         {
           "area": "intersection-observer/v2",
-          "files": 38,
+          "files": 52,
           "filesAllPass": 0,
-          "subtests": 40,
+          "subtests": 60,
           "passed": 0
         },
         {
           "area": "resize-observer",
-          "files": 34,
+          "files": 36,
           "filesAllPass": 0,
-          "subtests": 82,
+          "subtests": 86,
           "passed": 5
         },
         {
           "area": "url",
-          "files": 44,
+          "files": 45,
           "filesAllPass": 29,
-          "subtests": 8784,
-          "passed": 7138
+          "subtests": 9327,
+          "passed": 7797
         },
         {
           "area": "user-timing",
@@ -355,15 +356,29 @@
           "area": "web-animations/interfaces",
           "files": 43,
           "filesAllPass": 0,
-          "subtests": 368,
+          "subtests": 377,
           "passed": 5
         },
         {
+          "area": "xhr",
+          "files": 339,
+          "filesAllPass": 79,
+          "subtests": 1409,
+          "passed": 482
+        },
+        {
+          "area": "xhr/formdata",
+          "files": 17,
+          "filesAllPass": 16,
+          "subtests": 80,
+          "passed": 79
+        },
+        {
           "area": "total",
-          "files": 3447,
-          "filesAllPass": 1012,
-          "subtests": 186857,
-          "passed": 140797
+          "files": 3974,
+          "filesAllPass": 1230,
+          "subtests": 192060,
+          "passed": 143720
         }
       ]
     },
@@ -374,7 +389,7 @@
       "note": "not measured"
     },
     "jsdom": {
-      "version": "30.1.2",
+      "version": "31.3.0",
       "measured": true,
       "areas": [
         {
@@ -402,8 +417,8 @@
           "area": "FileAPI/blob",
           "files": 14,
           "filesAllPass": 8,
-          "subtests": 325,
-          "passed": 300
+          "subtests": 329,
+          "passed": 304
         },
         {
           "area": "FileAPI/file",
@@ -421,10 +436,10 @@
         },
         {
           "area": "FileAPI/reading-data-section",
-          "files": 14,
-          "filesAllPass": 11,
-          "subtests": 51,
-          "passed": 45
+          "files": 15,
+          "filesAllPass": 12,
+          "subtests": 55,
+          "passed": 48
         },
         {
           "area": "FileAPI/url",
@@ -456,9 +471,9 @@
         },
         {
           "area": "WebCryptoAPI/encrypt_decrypt",
-          "files": 5,
+          "files": 6,
           "filesAllPass": 0,
-          "subtests": 5,
+          "subtests": 26,
           "passed": 0
         },
         {
@@ -470,9 +485,9 @@
         },
         {
           "area": "WebCryptoAPI/import_export",
-          "files": 11,
+          "files": 12,
           "filesAllPass": 0,
-          "subtests": 5318,
+          "subtests": 5319,
           "passed": 34
         },
         {
@@ -519,24 +534,24 @@
         },
         {
           "area": "css/cssom-view",
-          "files": 221,
-          "filesAllPass": 32,
-          "subtests": 2379,
-          "passed": 573
+          "files": 231,
+          "filesAllPass": 41,
+          "subtests": 2421,
+          "passed": 644
         },
         {
           "area": "css/cssom",
-          "files": 252,
-          "filesAllPass": 133,
-          "subtests": 4326,
-          "passed": 2878
+          "files": 267,
+          "filesAllPass": 202,
+          "subtests": 4395,
+          "passed": 3341
         },
         {
           "area": "dom",
           "files": 11,
-          "filesAllPass": 8,
-          "subtests": 2058,
-          "passed": 1354
+          "filesAllPass": 9,
+          "subtests": 2113,
+          "passed": 1401
         },
         {
           "area": "dom/abort",
@@ -554,10 +569,10 @@
         },
         {
           "area": "dom/events",
-          "files": 91,
-          "filesAllPass": 67,
-          "subtests": 715,
-          "passed": 481
+          "files": 93,
+          "filesAllPass": 66,
+          "subtests": 738,
+          "passed": 496
         },
         {
           "area": "dom/lists",
@@ -568,38 +583,38 @@
         },
         {
           "area": "dom/nodes",
-          "files": 355,
-          "filesAllPass": 233,
-          "subtests": 9956,
-          "passed": 7144
+          "files": 385,
+          "filesAllPass": 245,
+          "subtests": 10913,
+          "passed": 7230
         },
         {
           "area": "dom/ranges",
           "files": 46,
-          "filesAllPass": 40,
-          "subtests": 44494,
-          "passed": 40317
+          "filesAllPass": 41,
+          "subtests": 44496,
+          "passed": 40320
         },
         {
           "area": "dom/traversal",
           "files": 17,
-          "filesAllPass": 15,
-          "subtests": 1607,
-          "passed": 1583
+          "filesAllPass": 16,
+          "subtests": 1609,
+          "passed": 1604
         },
         {
           "area": "domparsing",
-          "files": 45,
-          "filesAllPass": 25,
-          "subtests": 1127,
-          "passed": 342
+          "files": 90,
+          "filesAllPass": 26,
+          "subtests": 2643,
+          "passed": 379
         },
         {
           "area": "encoding",
-          "files": 46,
-          "filesAllPass": 18,
-          "subtests": 12059,
-          "passed": 7839
+          "files": 49,
+          "filesAllPass": 19,
+          "subtests": 12119,
+          "passed": 7862
         },
         {
           "area": "encoding/legacy-mb-japanese",
@@ -633,57 +648,57 @@
           "area": "encoding/streams",
           "files": 13,
           "filesAllPass": 0,
-          "subtests": 119,
+          "subtests": 126,
           "passed": 0
         },
         {
           "area": "hr-time",
-          "files": 13,
+          "files": 18,
           "filesAllPass": 2,
-          "subtests": 48,
-          "passed": 32
+          "subtests": 63,
+          "passed": 34
         },
         {
           "area": "html/dom",
-          "files": 143,
-          "filesAllPass": 77,
-          "subtests": 69348,
-          "passed": 52863
+          "files": 148,
+          "filesAllPass": 81,
+          "subtests": 69544,
+          "passed": 53010
         },
         {
           "area": "html/semantics",
-          "files": 424,
-          "filesAllPass": 229,
-          "subtests": 4954,
-          "passed": 3822
+          "files": 456,
+          "filesAllPass": 254,
+          "subtests": 5147,
+          "passed": 4013
         },
         {
           "area": "intersection-observer",
-          "files": 112,
+          "files": 116,
           "filesAllPass": 0,
-          "subtests": 197,
+          "subtests": 216,
           "passed": 5
         },
         {
           "area": "intersection-observer/v2",
-          "files": 38,
+          "files": 52,
           "filesAllPass": 0,
-          "subtests": 40,
+          "subtests": 60,
           "passed": 0
         },
         {
           "area": "resize-observer",
-          "files": 34,
+          "files": 36,
           "filesAllPass": 0,
-          "subtests": 82,
+          "subtests": 86,
           "passed": 5
         },
         {
           "area": "url",
-          "files": 44,
-          "filesAllPass": 28,
-          "subtests": 8782,
-          "passed": 6394
+          "files": 45,
+          "filesAllPass": 30,
+          "subtests": 9325,
+          "passed": 6793
         },
         {
           "area": "user-timing",
@@ -696,15 +711,29 @@
           "area": "web-animations/interfaces",
           "files": 43,
           "filesAllPass": 0,
-          "subtests": 368,
+          "subtests": 377,
           "passed": 5
         },
         {
+          "area": "xhr",
+          "files": 339,
+          "filesAllPass": 83,
+          "subtests": 1395,
+          "passed": 435
+        },
+        {
+          "area": "xhr/formdata",
+          "files": 17,
+          "filesAllPass": 15,
+          "subtests": 80,
+          "passed": 78
+        },
+        {
           "area": "total",
-          "files": 3447,
-          "filesAllPass": 962,
-          "subtests": 176171,
-          "passed": 127119
+          "files": 3974,
+          "filesAllPass": 1186,
+          "subtests": 181408,
+          "passed": 129144
         }
       ]
     },
